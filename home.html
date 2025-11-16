@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Locator Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+</header>
+
+<body>
+  <aside class="sidebar">
+    <h2>DESTINOVA</h2>
+    <nav>
+      <a href="home.html" class="active">Dashboard</a>
+      <a href="destination.html">Destinations</a>
+      <a href="map.html">Map</a>
+      <a href="statistics.html">Statistics</a>
+      <a href="index.html"> BACK</a>
+    </nav>
+  </aside>
+
+  <main class="dashboard">
+    <header>
+      <h1>Hello Traveler!</h1>
+      <p>Explore the best tourist spots in Malaybalay City</p>
+    </header>
+
+    <section class="destinations">
+      <h2>Popular Destinations</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="monastry.jpg" alt="monastry">
+          <h3>Monastery of Transfiguration</h3>
+        </div>
+        <div class="card">
+          <img src="kaamulangrounds.jpeg" alt="kaamulangrounds">
+          <h3>Kaamulan Grounds</h3>
+        </div>
+        <div class="card">
+          <img src="plazarizal.jpg" alt="plazarizal">
+          <h3>Plaza Rizal</h3>
+        </div>
+        <div class="card">
+          <img src="mt..jpg" alt="mt.capistrano">
+          <h3>Mt. Capistrano</h3>
+        </div>
+        <div class="card">
+          <img src="sabangan.jpeg" alt="sabangan">
+          <h3>Sabangan</h3>
+        </div>
+    </section>
+
+    <section class="map-chart">
+      <div class="map-container">
+        <h2>Tourist Spots Map</h2>
+        <div id="map"></div>
+      </div>
+
+      <div class="chart-container">
+        <h2>Visitor Trends</h2>
+        <canvas id="visitorChart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

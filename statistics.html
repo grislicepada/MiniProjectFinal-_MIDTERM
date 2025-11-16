@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistics - Travel Locator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <aside class="sidebar">
+        <h2>DESTINOVA</h2>
+        <nav>
+            <a href="home.html">Dashboard</a>
+            <a href="destination.html">Destinations</a>
+            <a href="map.html">Map</a>
+            <a href="statistics.html" class="active">Statistics</a>
+            <a href="index.html"> BACK</a>
+        </nav>
+    </aside>
+
+    <main class="dashboard">
+        <header>
+            <h1>Visitor Statistics</h1>
+            <p>Track and compare visitor trends across destinations</p>
+        </header>
+
+        <section class="chart-container">
+            <canvas id="visitorChart"></canvas>
+        </section>
+    </main>
+
+    <script>
+        const ctx = document.getElementById('visitorChart');
+
+        const data = {
+            labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+            datasets: [
+                {
+                    label: 'Monastery of Transfiguration',
+                    data: [1200, 1500, 1700, 2000, 2300, 2500],
+                    borderColor: '#a78bfa',
+                    backgroundColor: 'rgba(167,139,250,0.3)'
+                },
+                {
+                    label: 'Kaamulan Grounds',
+                    data: [2427, 2453, 3472, 5000, 1600, 1900],
+                    borderColor: '#34d399',
+                    backgroundColor: 'rgba(52,211,153,0.3)'
+                },
+                {
+                    label: 'Plaza Rizal',
+                    data: [500, 700, 950, 1100, 1300, 1600],
+                    borderColor: '#f87171',
+                    backgroundColor: 'rgba(248,113,113,0.3)'
+                },
+                {
+                    label: 'Mt. Capistrano',
+                    data: [400, 258, 367, 600, 746, 609],
+                    borderColor: '#32a852',
+                    backgroundColor: 'rgba(50, 168, 82,0.3)'
+                },
+                {
+                    label: 'Sabangan',
+                    data: [789, 456, 345, 450, 987, 503],
+                    borderColor: '#aa06bd',
+                    backgroundColor: 'rgba(170, 6, 189, 0.3)'
+                }
+            ]
+        };
+
+        new Chart(ctx, {
+            type: 'line',
+            data: data,
+            options: {
+                responsive: true,
+                plugins: { legend: { labels: { color: 'white' } } },
+                scales: {
+                    x: { ticks: { color: '#cbd5e1' } },
+                    y: { ticks: { color: '#cbd5e1' }, beginAtZero: true }
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

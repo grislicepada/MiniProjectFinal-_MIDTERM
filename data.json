@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Monastery of Transfiguration",
+    "desc": "Religious church known for its pyramid-shaped structure and serene environment.",
+    "lat": 8.114479,
+    "lng": 125.136420,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-5k3SisZ0yjVydlVua8COSLx7n1gSJe8gsg&s"
+  },
+  {
+    "name": "Kaamulan Grounds",
+    "desc": "Cultural park and festival venue — one of Malaybalay's top attractions celebrating Bukidnon heritage.",
+    "lat": 8.159552,
+    "lng": 125.133741,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDJnFb7klPdh5CcvyiW9WUYzTk7Azip37lNg&s"
+  },
+  {
+    "name": "Plaza Rizal",
+    "desc": "A relaxing public plaza and local gathering spot in Malaybalay City’s heart.",
+    "lat": 8.154221,
+    "lng": 125.128937,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQWizhWc8IpWzZ8UJ7SuiAQFuKVgVa7q4xhQ&s"
+  },
+  {
+    "name": "Mt. Capistrano",
+    "desc": " a hiking destination in Malaybalay City, Bukidnon, Philippines, known for its challenging trails and rewarding panoramic views of rice fields and surrounding mountains.",
+    "lat":8.010440, 
+    "lng": 125.177262,
+    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/13/db/0b/b9/go-as-long-as-you-can.jpg?w=900&h=500&s=1"
+  },
+  {
+    "name": "Sabangan",
+    "desc": " Sabangan is a locality in Malaybalay, Bukidnon, Northern Mindanao, Philippines. It is known for its clean fresh waters of the Kapangdan river, which provide natural swimming, picnic, and camping areas.",
+    "lat":8.20831, 
+    "lng":  125.14765,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYGpwcQe3ZGe11qRAFk_YTmxXIFlN0QrvgNQ&s"
+  }
+]
